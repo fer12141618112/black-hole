@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Black Hole - Videojuegos</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background-image:url('fondo.jpg');
+  background-size:cover;
+  background-attachment:fixed;
+}
+
+/* titulo */
+header{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  background-color:rgba(0,0,0,0.8);
+  color:white;
+  text-align:center;
+  padding:25px;
+  font-size:35px;
+  font-weight:bold;
+  z-index:1000;
+}
+
+/* botones */
+nav{
+  position:fixed;
+  top:110px;
+  width:100%;
+  background-color:rgba(0,0,0,0.7);
+  text-align:center;
+  padding:10px;
+  z-index:999;
+}
+nav button{
+  margin:6px;
+  padding:12px 25px;
+  font-size:18px;
+  border:none;
+  border-radius:6px;
+  background:#059;
+  color:white;
+  cursor:pointer;
+}
+nav button:hover{
+  background:#037;
+}
+
+/* banners */
+aside.left{
+  position:fixed;
+  left:0;
+  bottom:0;
+  top:170px;
+  width:150px;
+}
+aside.right{
+  position:fixed;
+  right:0;
+  bottom:0;
+  top:170px;
+  width:150px;
+}
+aside img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+section{
+  margin-top:170px;
+  margin-left:160px;
+  margin-right:160px;
+  padding:20px;
+  height:calc(100vh - 180px);
+  overflow-y:auto;
+  background-color:rgba(0,0,0,0.6);
+  color:white;
+  border-radius:8px;
+}
+
+img,video,audio{
+  width:85%;
+  border-radius:10px;
+  display:block;
+  margin:25px auto;
+}
+
+/* marca agua */
+footer{
+  text-align:center;
+  padding:10px;
+  color:white;
+  font-size:14px;
+  opacity:0.5;
+}
+</style>
+</head>
+<body>
+
+<header>BLACK HOLE - Videojuegos</header>
+
+<nav>
+  <button onclick="mostrar('historia')">Introducción</button>
+  <button onclick="mostrar('consolas')">Consolas</button>
+  <button onclick="mostrar('generos')">Géneros</button>
+  <button onclick="mostrar('industria')">Industria</button>
+  <button onclick="mostrar('links')">Descargas</button>
+</nav>
+
+<aside class="left"><img src="banner1.jpg"></aside>
+<aside class="right"><img src="banner2.jpg"></aside>
+
+
+<section id="contenido">
+<h2>Bienvenido a Black Hole</h2>
+<p>Selecciona un botón para explorar el universo de los videojuegos.</p>
+</section>
+
+
+<script>
+function mostrar(sec){
+
+let html="";
+
+if(sec=="historia"){
+html=`<h2>Introducción a Black Hole</h2>
+<p>
+Los videojuegos representan una de las industrias tecnológicas, culturales y sociales más importantes de la actualidad. Lejos de ser únicamente un medio de entretenimiento casual, se han convertido en un lenguaje universal capaz de unir a personas de todo el mundo sin importar el idioma, la edad o la ubicación geográfica. Dentro del universo de los videojuegos existen múltiples plataformas, géneros, estilos y décadas de evolución, lo que ha permitido construir una identidad propia digna de estudio académico, industrial y creativo. Black Hole es un nombre simbólico para representar el punto de atracción donde todo tipo de jugadores, desde los más casuales hasta los más experimentados, convergen en una fuerza de interés común: jugar, aprender y vivir experiencias interactivas.
+
+Los videojuegos han cambiado radicalmente la manera en que las personas consumen contenido. Antes, el usuario era solamente un espectador, pero ahora, el jugador se convierte en protagonista, toma decisiones, y determina directamente lo que ocurre dentro del mundo virtual. A diferencia del cine o de los libros, el videojuego no sólo cuenta una historia, sino que permite vivirla, modificarla y personalizarla. Ese nivel de inmersión ofrece un potencial enorme para el desarrollo cognitivo, la resolución de problemas, el análisis estratégico y la expresión emocional. Incluso, hay estudios psicológicos que demuestran que los videojuegos mejoran la capacidad de reacción, la coordinación mano-ojo, la memoria de trabajo y las habilidades de multitarea.
+
+La industria del gaming también es un ecosistema económicamente gigantesco. Supera incluso al cine de Hollywood en ingresos anuales y no parece detenerse. Plataformas como Steam, PlayStation Network, Nintendo eShop, Xbox Game Pass y la masificación del gaming móvil han hecho que jugar sea accesible prácticamente para cualquiera que tenga un dispositivo digital. El modelo Free-to-Play, por ejemplo, permitió que millones de jugadores entren a títulos sin pagar, pero con microtransacciones opcionales. Fortnite, Genshin Impact, Roblox, Warzone y League of Legends son ejemplos de cómo las estrategias de monetización cambiaron el mercado por completo.
+
+Al mismo tiempo, los videojuegos son cultura expresada digitalmente. Son arte visual, música, narrativa interactiva, programación, diseño gráfico, psicología, física simulada, sonido y creatividad combinadas. Son también un vehículo educativo, terapéutico y experimental. Existen juegos que enseñan historia, matemáticas, idiomas, ciencia y habilidades técnicas. Los videojuegos también funcionan como espacios sociales donde los amigos se reúnen virtualmente, como si fueran centros de convivencia digital.
+
+Black Hole no es solamente un nombre para un archivo o una página web, es una metáfora para representar el punto donde el jugador entra, se sumerge y no quiere salir, porque en los videojuegos existe una atmósfera única que combina desafío, emoción y logro personal. Esta página tiene como objetivo explorar esa esencia del gaming desde distintos ángulos, para comprender no sólo cómo se juega, sino también cómo los videojuegos se convirtieron en parte de la vida moderna.
+</p>
+<img src="imagen1.jpg">
+`;
+}
+
+if(sec=="consolas"){
+html=`<h2>Consolas y Plataformas</h2>
+<p>
+Los videojuegos no existirían sin el hardware donde pueden ejecutarse, y ese hardware se ha transformado a lo largo de décadas hasta convertirse en potentes máquinas capaces de simular mundos enormes y detallados. Las consolas como PlayStation, Xbox y Nintendo representan pilares fundamentales dentro de la historia del gaming, ya que permitieron llevar experiencias interactivas a millones de hogares desde los años 80 hasta la actualidad. Cada generación de consolas introdujo avances tecnológicos como mejores gráficos, sonido más realista, controles más precisos y acceso a servicios en línea que conectan jugadores en tiempo real. PlayStation, por ejemplo, es reconocida por su catálogo extenso y por franquicias exclusivas como God of War, Uncharted y The Last of Us. Xbox destaca por su integración con PC, servicios como Game Pass y una comunidad en línea sólida. Nintendo, por su parte, revolucionó el concepto de jugar con mecánicas innovadoras, como el movimiento del Wii o la portabilidad híbrida del Switch, sin enfocarse tanto en potencia, sino en diversión pura y creatividad.
+
+Pero las consolas no son los únicos dispositivos para jugar. La PC siempre ha sido un ecosistema abierto donde los jugadores pueden personalizar su experiencia según su presupuesto, desde construir computadoras de gama alta con tarjetas gráficas dedicadas hasta laptops económicas que permiten jugar títulos menos demandantes. La PC destaca especialmente por el mercado independiente (indie), ya que miles de desarrolladores tienen la libertad de crear juegos únicos sin depender de estudios gigantes para publicarlos. Plataformas como Steam, Epic Games Store y itch.io han permitido que pequeñas ideas se conviertan en éxitos mundiales, como ocurrió con juegos tipo “pixel art” que se volvieron obras de culto favoritos de la comunidad, como Undertale, Hollow Knight o Stardew Valley.
+
+Además, hoy existen millones de jugadores en teléfonos móviles, y el gaming móvil ha revolucionado la industria de una manera que nadie esperaba. Títulos como Free Fire, Call of Duty Mobile, Brawl Stars o Pokémon GO convirtieron el celular en una consola portátil universal accesible para todo el mundo. Gracias a los teléfonos, jugar ya no requiere una televisión, una computadora o una consola tradicional, basta con tener conexión a internet y una pantalla táctil. Las microtransacciones y los sistemas de recompensas diarias hacen que estos juegos se mantengan activos por años, sin necesidad de pagar para jugar.
+
+También existen plataformas retro que siguen vivas gracias a emuladores y comunidades dedicadas a preservar la historia del gaming. Sin importar si son de Sega, Atari, Super Nintendo o Game Boy, estos sistemas se mantienen vivos porque representan el origen del entretenimiento digital interactivo.
+
+En conclusión, el mundo del gaming se apoya en una amplia variedad de dispositivos que permiten jugar en cualquier contexto. Cada plataforma tiene su personalidad, ventajas y limitaciones, y eso es parte de lo que hace que la industria sea tan diversa y emocionante. No importa si una persona juega en consola, en PC o en móvil: todos comparten la misma pasión por experimentar mundos interactivos.
+</p>
+<img src="imagen2.jpg">
+`;
+}
+
+if(sec=="generos"){
+html=`<h2>Géneros de Videojuego</h2>
+<p>
+Los videojuegos pueden clasificarse en una gran variedad de géneros, y cada uno ofrece formas distintas de interacción, habilidades que desarrollar, emociones que experimentar y estilos visuales que explorar. Los géneros sirven como una guía para que los jugadores identifiquen qué tipo de experiencia prefieren, ya sea estrategia, acción, narrativa profunda o relajación. Un género muy influyente es el Action Adventure, donde combinas combates, exploración y resolución de acertijos. Juegos como The Legend of Zelda, God of War y Tomb Raider representan este tipo de aventuras épicas que permiten recorrer mundos amplios, desbloquear áreas nuevas, resolver rompecabezas y combatir enemigos intensos. Estos juegos mezclan historia con adrenalina, creando experiencias cinematográficas memorables.
+
+Otro género importante es el Shooter (FPS o TPS), donde el jugador se enfrenta usando armas de fuego y reflejos rápidos. Call of Duty, Halo o Fortnite son ejemplos donde la precisión, la estrategia y la coordinación en equipo son esenciales. El género shooter también se popularizó con el crecimiento del modo competitivo online, donde miles de jugadores pueden enfrentarse entre sí, creando comunidades globales que comparten estilos de juego, tácticas y rivalidades.
+
+En contraste, existen juegos de Rol (RPG), donde el jugador evoluciona a su personaje, sube de nivel, mejora habilidades y vive historias profundas. Títulos como Final Fantasy, Pokémon o Skyrim se centran más en decisiones, desarrollo de personalidad y construcción de mundos fantásticos. También existen subgéneros como los JRPG de estilo japonés o los ARPG orientados a acción directa como Diablo.
+
+Otro género muy popular es el Sandbox o mundo abierto, donde el jugador puede explorar libremente sin un orden fijo. Minecraft y Grand Theft Auto son ejemplos icónicos: uno permite construir mundos enteros bloque por bloque, mientras que el otro ofrece una ciudad viva llena de actividades, misiones, vehículos y libertad casi ilimitada. La diferencia clave es que en un sandbox no solo juegas el juego, sino que muchas veces tú creas tu propia historia.
+
+También existen juegos de deporte y carreras como FIFA, Rocket League o Forza. Estos se enfocan en simular competencias reales, con física y mecánicas técnicas que requieren precisión y práctica. Son muy populares especialmente entre jugadores casuales porque las reglas son fáciles de entender: anotar, competir, ganar.
+
+Y por último, no se puede olvidar el género casual y social, donde el objetivo es relajarse, entretenerse sin presión o compartir con amigos. Juegos como Candy Crush, Animal Crossing o Fall Guys permiten disfrutar sin necesidad de dedicar horas de entrenamiento.
+
+Cada género cumple una función emocional diferente. Algunos géneros ayudan a liberar estrés, otros enseñan estrategia, otros fomentan socialización o creatividad. Esa enorme variedad hace que los videojuegos no sean solo entretenimiento, sino también un medio cultural que influye en educación, convivencia, arte digital, industria tecnológica y hasta psicología.
+</p>
+<img src="imagen3.jpg">
+`;
+}
+
+if(sec=="industria"){
+html=`<h2>Industria de Videojuegos</h2>
+<p>
+La industria de los videojuegos es actualmente una de las áreas económicas, tecnológicas, artísticas y culturales más importantes a nivel mundial. Lo que antes era considerado solamente “juego para niños” ahora se ha transformado en un campo profesional con miles de empleos, empresas multimillonarias, eventos internacionales, universidades especializadas y demandas laborales muy diversas. Desarrollar un videojuego moderno requiere equipos multidisciplinarios que combinan informática, programación, diseño gráfico, arte digital, música, psicología, marketing, narrativa, animación y administración de proyectos profesionales.
+
+Los trabajos en esta industria pueden ir desde el rol de programador de motores gráficos en C++ para consolas de nueva generación, hasta modeladores 3D que crean personajes y escenarios; diseñadores de sistemas que balancean habilidades y niveles del juego; compositores musicales que generan ambientación sonora; escritores de guiones que construyen tramas complejas; expertos en redes que optimizan servidores para partidas en línea; testers de aseguramiento de calidad que buscan errores; y hasta analistas que estudian el comportamiento del jugador para mejorar la experiencia. Por eso, los videojuegos no son únicamente entretenimiento: son un producto industrial que mezcla conocimiento científico y creatividad.
+
+También es importante considerar la dimensión económica. Hoy existen empresas gigantes como PlayStation, Nintendo, Xbox, Tencent, Epic Games, Valve, Ubisoft, Capcom, EA, entre muchas otras. Estas compañías generan miles de millones de dólares al año y forman comunidades globales. Además, existe una escena independiente ―conocida como “indie”― donde pequeños equipos de 1 a 5 personas pueden crear juegos innovadores sin tener que trabajar en empresas grandes. Estos proyectos independientes han demostrado que la creatividad puede valer más que los gráficos hiperrealistas, y han producido éxitos que han ganado premios internacionales, como Undertale, Hollow Knight, Stardew Valley, Celeste, Cuphead y muchos otros.
+
+El sector profesional también incluye los esports, que ahora son considerados deportes electrónicos oficiales en muchos países. Hay torneos internacionales donde jugadores profesionales pueden ganar millones de dólares compitiendo. Juegos como League of Legends, Fortnite, Counter Strike, Valorant o Dota 2 llenan estadios y arenas completas. Existen equipos competitivos, entrenadores, analistas y psicólogos del rendimiento mental para mejorar la concentración y reducir el estrés competitivo. Incluso hay becas universitarias para estudiar y competir en videojuegos.
+
+Otro aspecto profesional importante son los streamers y creadores de contenido. Plataformas como YouTube, Twitch, Facebook Gaming y TikTok han permitido que miles de jugadores generen ingresos transmitiendo gameplay, haciendo reseñas, comentando noticias o analizando contenido de videojuegos. Esto también es parte de la industria porque genera publicidad, influencia y ventas directas.
+
+En conclusión, la industria del videojuego no es solo jugar. Es una industria completa que mueve economía, genera empleos, fomenta la creatividad, impulsa la investigación tecnológica y conecta a millones de personas. Para quienes estudian informática, los videojuegos no son solamente entretenimiento, sino una puerta laboral real que une tecnología con arte digital.
+</p>
+<img src="imagen4.jpeg">
+`;
+}
+
+if(sec=="links"){
+html=`<h2>Descargas y recomendaciones</h2>
+<p>Descargar videojuegos puede ser algo muy emocionante, especialmente cuando buscamos experiencias nuevas, mundos dinámicos, historias profundas o simplemente un juego para relajarnos después de estudiar o trabajar. Sin embargo, es fundamental hacerlo de manera responsable y desde plataformas oficiales para evitar virus, archivos maliciosos o páginas engañosas que puedan dañar la computadora, el celular o incluso comprometer información personal.</p>
+
+<h3>¿Dónde descargar videojuegos de forma segura?</h3>
+
+<p>Las plataformas más confiables son tiendas reconocidas, porque garantizan que el archivo es auténtico, original y sin modificaciones peligrosas.</p>
+
+<p><b>Steam:</b> <a href="https://store.steampowered.com/" target="_blank">https://store.steampowered.com/</a> — Miles de juegos, reseñas y actualizaciones constantes.</p>
+
+<p><b>Epic Games Store:</b> <a href="https://store.epicgames.com/" target="_blank">https://store.epicgames.com/</a> — Regala juegos completos cada semana.</p>
+
+<p><b>GOG:</b> <a href="https://www.gog.com/" target="_blank">https://www.gog.com/</a> — Juegos sin DRM, restaurados para PC modernas.</p>
+
+<p><b>Valorant:</b> <a href="https://playvalorant.com/" target="_blank">https://playvalorant.com/</a> — shooter táctico gratuito.</p>
+
+<br>
+
+<h3>Tiendas móviles oficiales</h3>
+
+<p><b>Google Play (Android):</b> <a href="https://play.google.com/store" target="_blank">https://play.google.com/store</a></p>
+<p><b>App Store (iOS):</b> <a href="https://www.apple.com/app-store/" target="_blank">https://www.apple.com/app-store/</a></p>
+
+<br>
+
+<h3>Recomendaciones de juegos</h3>
+
+<ul style="text-align:left; max-width:780px; margin:auto;">
+  <li>Fortnite – gratis (Epic)</li>
+  <li>Rocket League – gratis (Epic)</li>
+  <li>Counter Strike 2 – gratis (Steam)</li>
+  <li>Minecraft – de pago (oficial: <a href="https://www.minecraft.net/" target="_blank">minecraft.net</a>)</li>
+  <li>Genshin Impact – gratis (oficial: <a href="https://genshin.hoyoverse.com/" target="_blank">genshin.hoyoverse.com</a>)</li>
+</ul>
+
+<br>
+
+<h3>Conclusión</h3>
+
+<p>Descargar videojuegos correctamente no solo es ético, también es inteligente. Ahorras problemas, evitas virus, mantienes tus datos seguros y al mismo tiempo apoyas a los desarrolladores reales que hacen los juegos que te gustan.</p>
+<img src="imagen5.png">
+`;
+}
+
+document.getElementById("contenido").innerHTML=html;
+}
+</script>
+
+<footer> UMB - Universidad Mexiquense del Bicentenario </footer>
+
+</body>
+</html>
